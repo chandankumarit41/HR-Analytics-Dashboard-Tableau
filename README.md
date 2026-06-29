@@ -138,46 +138,16 @@ Add your dashboard screenshot here:
 
 ---
 
-## Repository Structure
 
-```bash
-HR-Analytics-Dashboard/
-│
-├── Dataset/
-│   └── HR_Data.xlsx
-│
-├── Dashboard/
-│   └── HR_Analytics.twb
-│
-├── Images/
-│   └── dashboard.png
-│
-└── README.md
-```
 
----
-
-## How to Use
-
-1. Clone this repository
-
-```bash
-git clone https://github.com/yourusername/HR-Analytics-Dashboard.git
-```
-
-2. Open Tableau Workbook
-
-3. Connect dataset if required
-
-4. Explore dashboard filters and insights
-
----
 
 ## Author
 
 **Chandan Kumar**
 
-LinkedIn: Add your LinkedIn URL  
+LinkedIn: www.linkedin.com/in/chandankumarit
+
+ 
 
 
 ---
