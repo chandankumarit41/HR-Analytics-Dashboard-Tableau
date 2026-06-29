@@ -125,7 +125,7 @@ This dashboard can help organizations:
 
 Add your dashboard screenshot here:
 
-![HR Analytics Dashboard](images/dashboard.png)
+![HR Analytics Dashboard](https://github.com/chandankumarit41/HR-Analytics-Dashboard-Tableau/blob/main/HR_Dashboard.png)
 
 ---
 
